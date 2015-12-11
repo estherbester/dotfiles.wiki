@@ -1,16 +1,16 @@
-vim
-tmux
-[tmux-resurrect](https://github.com/tmux-plugins/tmux-resurrect) 
+* vim
+* tmux
+* [tmux-resurrect](https://github.com/tmux-plugins/tmux-resurrect) 
 
 
-iTerm
-SimpleNote
-Alfred
-Caffeine
-Flux
-ShiftIt
-Sublimetext
+* iTerm
+* SimpleNote
+* Alfred
+* Caffeine
+* Flux
+* ShiftIt
+* SublimeText
 
-Chromium
-Chrome Canary
-Firefox Dev
+* Chromium
+* Chrome Canary
+* Firefox Dev
